@@ -1,4 +1,5 @@
 # Hi, I’m Harish Sehlangia 👋
+visit https://harish.sehlangia.com for more of me
 
 Computer Science student focused on becoming a solid software engineer by building real applications and mastering fundamentals over time.
 
